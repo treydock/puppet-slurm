@@ -21,6 +21,7 @@ describe 'slurmrestd' do
       if ['docker', 'hyperv'].include?(fact('virtual'))
         on nodes, 'chown root:root /run/munge'
       end
+      on hosts, 'journalctl -u slurmrestd.service'
       apply_manifest_on(nodes, pp, catch_changes: true)
     end
 
