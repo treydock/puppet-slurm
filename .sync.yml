@@ -14,6 +14,7 @@
     slurm_version:
       - '25.11.2'
       - '26.05.5'
+      - '26.11.0'
   #acceptance_includes:
   #  - set: el8
   #    puppet: puppet7
